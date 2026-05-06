@@ -1,0 +1,18 @@
+# Python cache
+__pycache__/
+*.pyc
+
+# Virtual environment
+venv/
+env/
+
+# Secrets
+client_secret.json
+.env
+
+# Uploads / temp files
+uploads/
+temp_images/
+
+# IDE
+.vscode/
